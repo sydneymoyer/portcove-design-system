@@ -1,0 +1,25 @@
+/* Portcove design tokens */
+@import url("https://fonts.googleapis.com/css2?family=Unbounded:wght@600;700&family=Geist:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap");
+
+:root {
+  /* Brand */
+  --pc-blue: #2346D8;
+  --pc-yellow: #FFC21A;
+  --pc-red: #EE3B2B;
+  --pc-green: #069330;
+
+  /* Neutrals */
+  --pc-ink: #0E1116;
+  --pc-paper: #F4F5F7;
+  --pc-white: #FFFFFF;
+  --pc-mute: #5B6270;
+  --pc-line: #DADDE3;
+
+  /* Gold (logo rim only) */
+  --pc-gold-rim: linear-gradient(180deg, #FFF1AC 0%, #E5BE5C 18%, #9F6A22 37%, #FFF4BB 46%, #F4D77C 53%, #AF7B29 68%, #F6DE8D 86%, #90601F 100%);
+
+  /* Type */
+  --pc-font-display: "Unbounded", system-ui, sans-serif;
+  --pc-font-body: "Geist", system-ui, sans-serif;
+  --pc-font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
